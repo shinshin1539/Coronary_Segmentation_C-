@@ -1,0 +1,15 @@
+{
+  "target_spacing": [0.5, 0.349609375, 0.349609375],
+  "interp_order_xy": 3,
+  "interp_order_z": 1,
+  "ct_norm": {
+    "use_dataset_stats": true,
+    "percentile_00_5": -167.0,
+    "percentile_99_5": 723.0,
+    "mean": 147.4600830078125,
+    "std": 178.3583221435547
+  },
+  "crop_nonzero": true,
+  "crop_margin_vox": 3,
+  "use_adaptive_tiling": false
+}
